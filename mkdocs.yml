@@ -1,0 +1,11 @@
+site_name: Kevin Gillespie
+nav:
+  - Home: index.md
+  - Biography: about.md
+  - Work: work.md
+  - Education: education.md
+  - Awards: awards.md
+  - Certifcations: certifications.md
+  - Qualifications: qualifications.md
+  - Projects: projects.md
+theme: readthedocs
